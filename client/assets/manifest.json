@@ -1,0 +1,76 @@
+{
+  "schema": 1,
+  "version": "1.0.0",
+  "packages": {
+    "core": {
+      "name": "Core Pack (đi kèm bộ cài)",
+      "version": "1.0.0",
+      "bundled": true,
+      "deps": [],
+      "size": 7618436
+    },
+    "characters": {
+      "name": "Character Pack",
+      "version": "1.0.0",
+      "bundled": false,
+      "deps": [
+        "core"
+      ],
+      "size": 0
+    },
+    "weapons": {
+      "name": "Weapon Pack",
+      "version": "1.0.0",
+      "bundled": false,
+      "deps": [
+        "core"
+      ],
+      "size": 0
+    },
+    "environment": {
+      "name": "Environment Pack",
+      "version": "1.0.0",
+      "bundled": false,
+      "deps": [
+        "core"
+      ],
+      "size": 0
+    },
+    "ultra-textures": {
+      "name": "Ultra Texture Pack",
+      "version": "1.0.0",
+      "bundled": false,
+      "deps": [
+        "environment"
+      ],
+      "size": 0
+    }
+  },
+  "assets": [
+    {
+      "id": "core/characters/mannequin/ual1_standard",
+      "version": "1.0.0",
+      "path": "core/characters/mannequin/ual1_standard.glb",
+      "size": 7618436,
+      "sha256": "69591853d817488edaa8fd9bf8fc1d821eaeaf789f8627b3cd23b41c4ed67997",
+      "package": "core",
+      "compression": "none",
+      "license": {
+        "name": "CC0 1.0",
+        "author": "Quaternius",
+        "source": "Universal Animation Library [Standard]",
+        "url": "https://quaternius.com/packs/universalanimationlibrary.html"
+      }
+    }
+  ],
+  "bindings": {
+    "characters": {
+      "A": [
+        "core/characters/mannequin/ual1_standard"
+      ],
+      "B": [
+        "core/characters/mannequin/ual1_standard"
+      ]
+    }
+  }
+}

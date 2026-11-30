@@ -1,0 +1,67 @@
+{
+  "name": "hachihi-counter-strike",
+  "version": "0.10.4-preview",
+  "description": "HACHIHI Counter-Strike - game FPS 3D (Three.js + Electron)",
+  "author": "HACHIHI",
+  "main": "electron/main.js",
+  "private": true,
+  "scripts": {
+    "build": "node build.js",
+    "start": "node build.js && electron .",
+    "test": "node test/core.mjs && node test/keys.mjs && node test/maps.mjs && node test/nade.mjs && node test/assets.mjs && node test/env.mjs && node test/weaponkeys.mjs && node test/proctex.mjs && node test/gait.mjs && node test/characterRig.mjs && node test/hud.mjs && node test/revive.mjs",
+    "web": "node build.js && node serve.js",
+    "dist": "node build.js --min && electron-builder --win nsis"
+  },
+  "devDependencies": {
+    "electron": "^33.0.0",
+    "electron-builder": "^25.1.8",
+    "esbuild": "^0.24.0",
+    "three": "^0.170.0"
+  },
+  "build": {
+    "appId": "vn.hachihi.counterstrike",
+    "productName": "HACHIHI Counter-Strike",
+    "directories": {
+      "output": "release"
+    },
+    "files": [
+      "electron/**/*",
+      "shared/**/*",
+      "dist/bundle.js",
+      "dist/decoders/**/*",
+      "index.html",
+      "style.css",
+      "package.json"
+    ],
+    "win": {
+      "target": [
+        {
+          "target": "nsis",
+          "arch": [
+            "x64"
+          ]
+        }
+      ]
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true
+    },
+    "extraResources": [
+      {
+        "from": "assets",
+        "to": "assets",
+        "filter": [
+          "manifest.json",
+          "packs.json",
+          "licenses.json",
+          "bindings.json",
+          "publisher.pub.pem",
+          "update.json",
+          "core/**"
+        ]
+      }
+    ]
+  }
+}
