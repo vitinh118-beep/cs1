@@ -1,0 +1,17 @@
+{
+  "name": "hachihi-cs-server",
+  "version": "0.10.4-preview",
+  "description": "Game server cho HACHIHI Counter-Strike (Node.js + WebSocket)",
+  "main": "server.js",
+  "private": true,
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test/economy.js && node test/maps.js && node test/bots.js && node test/scope.js && node test/smoke.js && node test/combat.js && node test/mansion-doors.js && node test/auto-knife.js && node test/remote-airborne.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
+}
